@@ -1,0 +1,24 @@
+{
+  "source_sha256": "58fb59c63089e564d835e4aabe19d371757de1137a5bf1888243ae386c4b7a97",
+  "default_case": "TARGET_C20_L10",
+  "cases": 24,
+  "monthly_method_rows": 576,
+  "forecast_year": 2018,
+  "maximum_baseline_difference": 0.0005850974775967188,
+  "assumptions": [
+    "Same monthly 2017 transaction mix and HW-derived Base volume weights as Sales Forecast.",
+    "Pre-discount unit prices unchanged; cap only discounts exceeding the threshold within scope.",
+    "Volume loss applies only to repriced lines, not all sales; no learned demand elasticity.",
+    "Accounting cost proxy = historical Sales - Profit, fixed per original basket; revenue and cost scale with retained volume.",
+    "XGBoost policy profit = saved checked baseline + conditional model-predicted delta; not a causal estimate.",
+    "Customer, region expansion, operations and cross-sell actions have no numerical uplift assigned without extra evidence.",
+    "Do not add Accounting and XGBoost uplifts together or add historical Discount Lab gains to 2018 projections."
+  ],
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "sklearn": "1.6.1",
+    "xgboost": "3.4.1"
+  }
+}

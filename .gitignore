@@ -1,0 +1,13 @@
+# Python environment and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Notebook reruns
+ML/notebooks/review_outputs/
+
+# Local system files
+Thumbs.db
+.DS_Store

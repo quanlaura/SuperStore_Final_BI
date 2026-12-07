@@ -1,0 +1,25 @@
+﻿Case ID,Scope Code,Scope,Discount Cap Pct,Volume Loss Pct,Case Label
+TARGET_C10_L0,TARGET,Tables & Bookcases / East & Central,10,0,Tables & Bookcases / East & Central | Cap 10% | Volume loss 0%
+TARGET_C10_L5,TARGET,Tables & Bookcases / East & Central,10,5,Tables & Bookcases / East & Central | Cap 10% | Volume loss 5%
+TARGET_C10_L10,TARGET,Tables & Bookcases / East & Central,10,10,Tables & Bookcases / East & Central | Cap 10% | Volume loss 10%
+TARGET_C10_L20,TARGET,Tables & Bookcases / East & Central,10,20,Tables & Bookcases / East & Central | Cap 10% | Volume loss 20%
+TARGET_C15_L0,TARGET,Tables & Bookcases / East & Central,15,0,Tables & Bookcases / East & Central | Cap 15% | Volume loss 0%
+TARGET_C15_L5,TARGET,Tables & Bookcases / East & Central,15,5,Tables & Bookcases / East & Central | Cap 15% | Volume loss 5%
+TARGET_C15_L10,TARGET,Tables & Bookcases / East & Central,15,10,Tables & Bookcases / East & Central | Cap 15% | Volume loss 10%
+TARGET_C15_L20,TARGET,Tables & Bookcases / East & Central,15,20,Tables & Bookcases / East & Central | Cap 15% | Volume loss 20%
+TARGET_C20_L0,TARGET,Tables & Bookcases / East & Central,20,0,Tables & Bookcases / East & Central | Cap 20% | Volume loss 0%
+TARGET_C20_L5,TARGET,Tables & Bookcases / East & Central,20,5,Tables & Bookcases / East & Central | Cap 20% | Volume loss 5%
+TARGET_C20_L10,TARGET,Tables & Bookcases / East & Central,20,10,Tables & Bookcases / East & Central | Cap 20% | Volume loss 10%
+TARGET_C20_L20,TARGET,Tables & Bookcases / East & Central,20,20,Tables & Bookcases / East & Central | Cap 20% | Volume loss 20%
+ALL_C10_L0,ALL,All high-discount sales,10,0,All high-discount sales | Cap 10% | Volume loss 0%
+ALL_C10_L5,ALL,All high-discount sales,10,5,All high-discount sales | Cap 10% | Volume loss 5%
+ALL_C10_L10,ALL,All high-discount sales,10,10,All high-discount sales | Cap 10% | Volume loss 10%
+ALL_C10_L20,ALL,All high-discount sales,10,20,All high-discount sales | Cap 10% | Volume loss 20%
+ALL_C15_L0,ALL,All high-discount sales,15,0,All high-discount sales | Cap 15% | Volume loss 0%
+ALL_C15_L5,ALL,All high-discount sales,15,5,All high-discount sales | Cap 15% | Volume loss 5%
+ALL_C15_L10,ALL,All high-discount sales,15,10,All high-discount sales | Cap 15% | Volume loss 10%
+ALL_C15_L20,ALL,All high-discount sales,15,20,All high-discount sales | Cap 15% | Volume loss 20%
+ALL_C20_L0,ALL,All high-discount sales,20,0,All high-discount sales | Cap 20% | Volume loss 0%
+ALL_C20_L5,ALL,All high-discount sales,20,5,All high-discount sales | Cap 20% | Volume loss 5%
+ALL_C20_L10,ALL,All high-discount sales,20,10,All high-discount sales | Cap 20% | Volume loss 10%
+ALL_C20_L20,ALL,All high-discount sales,20,20,All high-discount sales | Cap 20% | Volume loss 20%

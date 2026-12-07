@@ -1,0 +1,39 @@
+{
+  "source_sha256": "58fb59c63089e564d835e4aabe19d371757de1137a5bf1888243ae386c4b7a97",
+  "source_lines": 9994,
+  "orders": 5009,
+  "multi_category_orders": 2346,
+  "multi_category_order_share": 0.4683569574765422,
+  "avg_dispatch_days_per_order": 3.9574765422239966,
+  "sales": 2297200.8603,
+  "profit": 286397.0217,
+  "subcategories": 17,
+  "rules": 58,
+  "strongest_lift": 1.3768834500733018,
+  "min_support": 0.005,
+  "min_pair_orders": 26,
+  "train_orders": 3322,
+  "test_orders": 1687,
+  "ship_modes": {
+    "First Class": {
+      "orders": 787,
+      "avg_dispatch_days": 2.1880559085133418
+    },
+    "Same Day": {
+      "orders": 264,
+      "avg_dispatch_days": 0.045454545454545456
+    },
+    "Second Class": {
+      "orders": 964,
+      "avg_dispatch_days": 3.232365145228216
+    },
+    "Standard Class": {
+      "orders": 2994,
+      "avg_dispatch_days": 5.001002004008016
+    }
+  },
+  "scope": "2014-2017 descriptive snapshot; one order is one basket; single-category orders retained.",
+  "method": "Apriori frequent singleton pruning -> candidate pairs -> frequent pairs; max itemset length 2; generate both directions with lift > 1.",
+  "validation": "2014-2016 candidate discovery, 2017 descriptive repeat check. Reappears requires at least 10 test co-orders and test lift > 1; not a significance test or proof of business uplift.",
+  "operations_definition": "Calendar days from Order Date to Ship Date, averaged per distinct order. No arrival dates or observed delivery SLA available."
+}

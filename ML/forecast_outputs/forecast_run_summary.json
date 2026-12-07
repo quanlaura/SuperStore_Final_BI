@@ -1,0 +1,47 @@
+{
+  "source_sha256": "58fb59c63089e564d835e4aabe19d371757de1137a5bf1888243ae386c4b7a97",
+  "source_rows": 9994,
+  "historical_sales": 2297200.8603,
+  "historical_profit": 286397.0217,
+  "training": "2014-2016",
+  "test": "2017",
+  "refit": "2014-2017",
+  "forecast_year": 2018,
+  "sales_2017": 733215.2551999999,
+  "sales_forecast_2018": 777722.7638956959,
+  "sales_target_2018": 843197.54348,
+  "base_profit_scenario_2018": 97687.54504394531,
+  "scenario_volume_factors": {
+    "Downside": 0.9,
+    "Base": 1.0,
+    "Upside": 1.1
+  },
+  "target_growth_assumption": 0.15,
+  "hw_specification": "additive trend, multiplicative seasonality, 12 months; fit in thousands",
+  "hw_optimizer_converged_holdout": true,
+  "hw_optimizer_converged_final": true,
+  "profit_features": [
+    "Sales",
+    "Quantity",
+    "Discount",
+    "Unit Sales",
+    "Month",
+    "Quarter",
+    "Category",
+    "Sub-Category",
+    "Region",
+    "State",
+    "Segment",
+    "Ship Mode"
+  ],
+  "profit_assumptions": "Preserve each 2017 month product/customer/region/discount/unit-price mix; scale volume weights to monthly sales forecast. No causal policy effect estimated.",
+  "uncertainty": "Downside/Upside are +/-10% volume assumptions, NOT 95% prediction intervals. Margin stays the same across volume scenarios in each month.",
+  "versions": {
+    "python": "3.13.18",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "statsmodels": "0.15.0",
+    "sklearn": "1.6.1",
+    "xgboost": "3.4.1"
+  }
+}

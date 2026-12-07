@@ -1,0 +1,23 @@
+{
+  "source_file": "/content/Sample - Superstore.csv",
+  "source_sha256": "58fb59c63089e564d835e4aabe19d371757de1137a5bf1888243ae386c4b7a97",
+  "source_rows": 9994,
+  "customers": 793,
+  "snapshot_date": "2017-12-31",
+  "selected_clusters": 2,
+  "requested_clusters": "auto",
+  "sales": 2297200.8603,
+  "profit": 286397.02170000004,
+  "python_version": "3.13.16",
+  "sklearn_version": "1.6.1",
+  "pandas_version": "2.2.3",
+  "numpy_version": "2.4.6",
+  "method": "log1p(R,F,M), StandardScaler, KMeans; 30 initializations and 3 seeds",
+  "selection": "Best mean silhouette among stable, non-tiny clusters; review business meaning",
+  "naming": "Based on cluster mean recency/spend relative to customer-level medians",
+  "limitations": [
+    "Static snapshot; Power BI slicers do not retrain clusters.",
+    "Lapsed describes observed inactivity, not a predicted probability of churn.",
+    "Rebuild historical snapshots before using RFM features in a predictive training set."
+  ]
+}
